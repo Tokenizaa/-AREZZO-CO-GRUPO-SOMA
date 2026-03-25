@@ -29,7 +29,7 @@ import {
   PolarAngleAxis, 
   PolarRadiusAxis
 } from 'recharts';
-import { cn } from '@/src/lib/utils';
+import { cn } from './lib/utils';
 
 const TRIAD_DATA = [
   { name: 'Parceria Estratégica', value: 65, color: '#4f46e5' },
@@ -74,7 +74,7 @@ export default function App() {
         <div className="max-w-7xl mx-auto px-4 h-16 flex items-center justify-between">
           <div className="flex items-center space-x-2">
             <div className="w-8 h-8 bg-indigo-600 rounded-lg flex items-center justify-center text-white font-bold">A</div>
-            <span className="font-bold text-gray-900 tracking-tight">AREZZO&CO + GRUPO SOMA</span>
+            <span className="font-bold text-gray-900 tracking-tight">AZZAS 2154 ANALYTICS</span>
           </div>
           <div className="hidden md:flex space-x-6">
             <NavItem href="#triade">Tríade</NavItem>
@@ -97,21 +97,6 @@ export default function App() {
             animate={{ opacity: 1, x: 0 }}
             transition={{ duration: 0.6 }}
           >
-            <div className="flex items-center gap-6 mb-8">
-              <img 
-                src="https://logodownload.org/wp-content/uploads/2021/04/arezzo-co-logo.png" 
-                alt="Arezzo&Co" 
-                className="h-12 object-contain hover:scale-105 transition-all"
-                referrerPolicy="no-referrer"
-              />
-              <div className="h-8 w-px bg-gray-200"></div>
-              <img 
-                src="https://logodownload.org/wp-content/uploads/2021/04/grupo-soma-logo.png" 
-                alt="Grupo Soma" 
-                className="h-12 object-contain hover:scale-105 transition-all"
-                referrerPolicy="no-referrer"
-              />
-            </div>
             <h1 className="text-5xl md:text-6xl font-extrabold text-gray-900 leading-tight mb-6">
               O "Big Bang" da <span className="text-indigo-600">Moda Brasileira</span>
             </h1>
@@ -480,7 +465,7 @@ export default function App() {
         <div className="max-w-7xl mx-auto px-4 text-center">
           <div className="flex items-center justify-center space-x-2 mb-6">
             <div className="w-6 h-6 bg-indigo-600 rounded flex items-center justify-center text-white text-xs font-bold">A</div>
-            <span className="font-bold text-gray-900 tracking-tight">AREZZO&CO + GRUPO SOMA</span>
+            <span className="font-bold text-gray-900 tracking-tight">AZZAS 2154</span>
           </div>
           <p className="text-gray-400 text-sm mb-2">Análise baseada em Fatos Relevantes e Dados Públicos de Mercado (CVM).</p>
           <p className="text-gray-300 text-xs">© 2024 Azzas 2154 - Estudo de Caso de Negociação</p>
